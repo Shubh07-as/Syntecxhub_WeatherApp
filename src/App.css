@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: radial-gradient(circle at top left, #1e293b, #0f172a 70%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app-container {
+  background: rgba(30, 41, 59, 0.8);
+  backdrop-filter: blur(10px);
+  padding: 40px;
+  border-radius: 24px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  width: 360px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+h1 {
+  color: #f1f5f9;
+  margin-bottom: 25px;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  font-size: 15px;
+  outline: none;
+  margin-bottom: 15px;
+  background-color: rgba(15, 23, 42, 0.6);
+  color: #f1f5f9;
+  transition: border-color 0.3s;
+}
+
+input::placeholder {
+  color: #94a3b8;
+}
+
+input:focus {
+  border-color: #38bdf8;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #38bdf8, #6366f1);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(99, 102, 241, 0.4);
+}
+
+.error {
+  color: #f87171;
+  margin-top: 15px;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.weather-card {
+  margin-top: 20px;
+  padding: 25px;
+  background: rgba(15, 23, 42, 0.6);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.weather-card h2 {
+  color: #f1f5f9;
+  margin-bottom: 12px;
+  font-size: 22px;
+}
+
+.weather-card p {
+  color: #cbd5e1;
+  margin: 6px 0;
+  font-size: 15px;
+}
+select {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  font-size: 14px;
+  outline: none;
+  margin-bottom: 12px;
+  background-color: rgba(15, 23, 42, 0.6);
+  color: #f1f5f9;
+  cursor: pointer;
+}
+
+select:focus {
+  border-color: #38bdf8;
+}
+
+select option {
+  background-color: #1e293b;
+  color: #f1f5f9;
+}
+
+.weather-icon {
+  font-size: 60px;
+  margin-bottom: 10px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.temp {
+  font-size: 32px;
+  font-weight: 700;
+  color: #38bdf8;
+  margin: 8px 0;
+}
+
+.condition {
+  text-transform: capitalize;
+  font-style: italic;
+}
+
+.app-container {
+  animation: fadeIn 0.6s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
